@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n*.pyo\n*.pyd\n.env\n.venv\nvenv/\nENV/\n.env/\n.idea/\n.vscode/\n*.log\n
